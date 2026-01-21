@@ -4,6 +4,7 @@
 // Deskripsi: Halaman kasir untuk proses pembayaran pemesanan.
 // Initial: Kasir belum bisa memproses pembayaran.
 // Final: Kasir dapat input ID pemesanan dan jumlah bayar, lalu proses transaksi pembayaran.
+// Author: [ilyas], v1.0, 2026-01-21
 
 import { useEffect, useState } from 'react';
 import axios from 'axios';

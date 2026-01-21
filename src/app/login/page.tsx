@@ -4,6 +4,7 @@
 // Deskripsi: Halaman login untuk admin, kasir, dan pelanggan.
 // Initial: Pengguna belum login.
 // Final: Token dan role tersimpan di localStorage lalu diarahkan ke halaman sesuai role.
+// Author: [ilyas], v1.0, 2026-01-21
 
 import { FormEvent, useState } from 'react';
 import axios from 'axios';

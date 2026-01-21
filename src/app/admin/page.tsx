@@ -5,7 +5,7 @@
 // Deskripsi: Dashboard Admin/Kasir untuk tambah, edit, hapus layanan.
 // Initial: Admin belum bisa manage layanan.
 // Final: Admin dapat add/edit/delete layanan dengan modal yang user-friendly.
-// Author: [Nama], v1.0, 2026-01-21
+// Author: [ilyas], v1.0, 2026-01-21
 
 import { useEffect, useState } from 'react';
 import axios from 'axios';

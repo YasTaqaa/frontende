@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+// Author: [ilyas], v1.0, 2026-01-21
 'use client';
 
 import { useEffect, useState } from 'react';
